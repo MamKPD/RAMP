@@ -3,20 +3,6 @@ function select(button,group){document.querySelectorAll(group).forEach(b=>{b.cla
 function table(setting){document.querySelector('#scores').innerHTML=data[setting].map((r,i)=>`<tr class="${i===2?'final':''}">${r.map((v,j)=>j===0?`<th scope="row">${v}</th>`:`<td>${v}</td>`).join('')}</tr>`).join('');}
 document.querySelectorAll('[data-setting]').forEach(b=>b.onclick=()=>{select(b,'[data-setting]');table(b.dataset.setting);});table(2);
 const video=document.querySelector('#comparison');
-const comparisons={
-  93:{frames:300,caption:'A guy picks up the teapot in his right hand and pours it into a mug. He then picks up the mug in his left hand and pours it into a washbasin.'},
-  81:{frames:235,caption:'The individual washes the lemon with his left hand, turns off the faucet, picks up the plate with his right hand, and puts the lemon on the plate with his left hand.'},
-  160:{frames:232,caption:'A person picks up an apple with his left hand, puts it in a bowl, and picks up a lemon with his right hand, putting it in the same bowl.'},
-  105:{frames:300,caption:'A person picks up an apple with his right hand, smells it, and puts it on a plate. Then, he proceeds to do the same with a chili pepper.'}
-};
-document.querySelectorAll('[data-sample]').forEach(b=>b.onclick=()=>{
-  const id=b.dataset.sample,item=comparisons[id];
-  select(b,'[data-sample]');video.pause();video.poster=`assets/comparison${id}.jpg`;video.src=`assets/comparison${id}_web.mp4`;
-  video.setAttribute('aria-label',`HIMO and RAMP comparison, Sample ${id}`);video.load();
-  document.querySelector('#video-label').textContent=`Sample ${id} · ${item.frames} frames · 30 fps`;
-  document.querySelector('#comparison-prompt').textContent=`Input text: ${item.caption}`;
-  document.querySelector('#comparison-download').href=`assets/comparison${id}.mp4`;
-});
 document.querySelector('#restart').onclick=()=>{video.pause();video.currentTime=0;};
 
 document.querySelectorAll('video').forEach(player=>player.addEventListener('play',()=>document.querySelectorAll('video').forEach(other=>{if(other!==player)other.pause();})));
