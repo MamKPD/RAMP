@@ -11,11 +11,11 @@ const comparisons={
 };
 document.querySelectorAll('[data-sample]').forEach(b=>b.onclick=()=>{
   const id=b.dataset.sample,item=comparisons[id];
-  select(b,'[data-sample]');video.pause();video.poster=`assets/comparison${id}.jpg`;video.src=`assets/comparison${id}.mp4`;
+  select(b,'[data-sample]');video.pause();video.poster=`assets/comparison${id}.jpg`;video.src=`assets/comparison${id}_web.mp4`;
   video.setAttribute('aria-label',`HIMO and RAMP comparison, Sample ${id}`);video.load();
   document.querySelector('#video-label').textContent=`Sample ${id} · ${item.frames} frames · 30 fps`;
   document.querySelector('#comparison-prompt').textContent=`Input text: ${item.caption}`;
-  document.querySelector('#comparison-download').href=video.getAttribute('src');
+  document.querySelector('#comparison-download').href=`assets/comparison${id}.mp4`;
 });
 document.querySelector('#restart').onclick=()=>{video.pause();video.currentTime=0;};
 

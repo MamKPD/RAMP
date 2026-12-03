@@ -10,6 +10,11 @@
     "sha256": "a394ce7ffd8c89851c12ce142c8ad5c37d8418f35f9b3e8abdfc945fdd73d7a3"
   },
   {
+    "file": "assets/comparison105_web.mp4",
+    "bytes": 463296,
+    "sha256": "0ee01d911168603cd3e5f046e2a0481af7941ee86273b9d365f0e3f1757b7b9c"
+  },
+  {
     "file": "assets/comparison160.jpg",
     "bytes": 130405,
     "sha256": "5e209d7331f55d9586ef9e320c1216abfe52af13d0d10867c02d65f9f6aae07e"
@@ -18,6 +23,11 @@
     "file": "assets/comparison160.mp4",
     "bytes": 1194882,
     "sha256": "b0c59a9aa353e28d88d2bf7699234b2d4db320b65b0ae567d065957cf694a31c"
+  },
+  {
+    "file": "assets/comparison160_web.mp4",
+    "bytes": 351472,
+    "sha256": "60a133c8a3eebb2591af0ddb31da0c1b1f36e331a3580c741387006f8332f012"
   },
   {
     "file": "assets/comparison81.jpg",
@@ -30,6 +40,11 @@
     "sha256": "435d2dd495333d884a99e343c489b7f5d17841dd93cc907c85ed472d1418d0db"
   },
   {
+    "file": "assets/comparison81_web.mp4",
+    "bytes": 345649,
+    "sha256": "452df67727af8db0d137b6b6c3aeae4035604fbbf38343b2fc47847f47c5c5e2"
+  },
+  {
     "file": "assets/comparison93.jpg",
     "bytes": 132886,
     "sha256": "3a0b9ecc08eebd7dacc74c4ae1943c6abf0034476fc2bc6d4d1d2130d75592de"
@@ -38,6 +53,11 @@
     "file": "assets/comparison93.mp4",
     "bytes": 1639336,
     "sha256": "a888702b9368102909b394c769ae282c120db1223894a02fcec625ffca0d0a80"
+  },
+  {
+    "file": "assets/comparison93_web.mp4",
+    "bytes": 453887,
+    "sha256": "fc288fc3c393443b77dae4becd531d7f52c852b60663bf32821a09a54b5242e2"
   },
   {
     "file": "assets/comparisons.json",
