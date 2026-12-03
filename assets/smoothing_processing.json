@@ -1,0 +1,10 @@
+{
+  "sample": 160,
+  "filter": "translations: Savitzky-Golay window5/poly2; rotations: weighted local SO(3) average window5, weights1/2/3/2/1; no contact correction",
+  "fps": 30,
+  "frames": 232,
+  "raw_mean_translation_second_difference_m": 0.002373120514675975,
+  "smoothed_mean_translation_second_difference_m": 0.002207590965554118,
+  "max_translation_change_m": 0.0075368680991232395,
+  "note": "Visualization post-processing only. Does not replace raw results or quantitative metrics. No claim of preserved contact."
+}

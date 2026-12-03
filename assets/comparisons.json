@@ -1,0 +1,70 @@
+[
+  {
+    "sample": 93,
+    "caption": "A guy picks up the teapot in his right hand and pours it into a mug. He then picks up the mug in his left hand and pours it into a washbasin.",
+    "frames": 300,
+    "fps": 30,
+    "size": [
+      1920,
+      1080
+    ],
+    "source_sha256": {
+      "HIMO Baseline": "9cb5f754f62c05c698704d2509ee89f21942b6e8e58e4c78864b8d0efb54c8eb",
+      "RAMP + post-processing": "48cf3d29dcc0425dd83c7ebda0020f28302fdc8d521cb5211a63cafbc610e869"
+    },
+    "video_sha256": "a888702b9368102909b394c769ae282c120db1223894a02fcec625ffca0d0a80",
+    "render": "Shared fixed camera, bounds, body shape, meshes, lighting and frame index. No temporal warping.",
+    "note": "Right is RAMP with visualization postprocessing, not raw model output. Left is locally reproduced HIMO baseline. No new motion corrections applied by this rendering script."
+  },
+  {
+    "sample": 81,
+    "caption": "The individual washes the lemon with his left hand, turns off the faucet, picks up the plate with his right hand, and puts the lemon on the plate with his left hand.",
+    "frames": 235,
+    "fps": 30,
+    "size": [
+      1920,
+      1080
+    ],
+    "source_sha256": {
+      "HIMO Baseline": "f062e740b01feabda8e7c337adbc37fc93b6bb365e21b3924313e17409fcdf82",
+      "RAMP + post-processing": "baeb2861f7ba92e6efe490b411e1de3dc3bdaa5d9b3b3142b14f481761cf79cb"
+    },
+    "video_sha256": "435d2dd495333d884a99e343c489b7f5d17841dd93cc907c85ed472d1418d0db",
+    "render": "Shared fixed camera, bounds, body shape, meshes, lighting and frame index. No temporal warping.",
+    "note": "Right is RAMP with visualization postprocessing, not raw model output. Left is locally reproduced HIMO baseline. No new motion corrections applied by this rendering script."
+  },
+  {
+    "sample": 160,
+    "caption": "A person picks up an apple with his left hand, puts it in a bowl, and picks up a lemon with his right hand, putting it in the same bowl.",
+    "frames": 232,
+    "fps": 30,
+    "size": [
+      1920,
+      1080
+    ],
+    "source_sha256": {
+      "HIMO Baseline": "8a5bd2d37d7914171475baaa5605a1ee1f2fd43eb05a4d88b23f15ea9a82a82d",
+      "RAMP + post-processing": "178529aa9621e9bf287a7e1c0a986b1f3ad98034f5d49906641ecb63aae33e57"
+    },
+    "video_sha256": "b0c59a9aa353e28d88d2bf7699234b2d4db320b65b0ae567d065957cf694a31c",
+    "render": "Shared fixed camera, bounds, body shape, meshes, lighting and frame index. No temporal warping.",
+    "note": "Right is RAMP with visualization postprocessing, not raw model output. Left is locally reproduced HIMO baseline. No new motion corrections applied by this rendering script."
+  },
+  {
+    "sample": 105,
+    "caption": "A person picks up an apple with his right hand, smells it, and puts it on a plate. Then, he proceeds to do the same with a chili pepper.",
+    "frames": 300,
+    "fps": 30,
+    "size": [
+      1920,
+      1080
+    ],
+    "source_sha256": {
+      "HIMO Baseline": "cecfd60998aefe3eb893eec25458273078ac51ebd1c43c78a7149a63693e51b0",
+      "RAMP + post-processing": "b73385edea88a9695ca82127790ee3158eadd78d7e36f42668ce7ac869a428aa"
+    },
+    "video_sha256": "a394ce7ffd8c89851c12ce142c8ad5c37d8418f35f9b3e8abdfc945fdd73d7a3",
+    "render": "Shared fixed camera, bounds, body shape, meshes, lighting and frame index. No temporal warping.",
+    "note": "Right is RAMP with visualization postprocessing, not raw model output. Left is locally reproduced HIMO baseline. No new motion corrections applied by this rendering script."
+  }
+]

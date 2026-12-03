@@ -1,5 +1,50 @@
 [
   {
+    "file": "assets/comparison105.jpg",
+    "bytes": 132059,
+    "sha256": "9f79666c06ca28c6c9c8c1d0498407016e584d9b2a544e39e6fb7e4e85e01531"
+  },
+  {
+    "file": "assets/comparison105.mp4",
+    "bytes": 1627967,
+    "sha256": "a394ce7ffd8c89851c12ce142c8ad5c37d8418f35f9b3e8abdfc945fdd73d7a3"
+  },
+  {
+    "file": "assets/comparison160.jpg",
+    "bytes": 130405,
+    "sha256": "5e209d7331f55d9586ef9e320c1216abfe52af13d0d10867c02d65f9f6aae07e"
+  },
+  {
+    "file": "assets/comparison160.mp4",
+    "bytes": 1194882,
+    "sha256": "b0c59a9aa353e28d88d2bf7699234b2d4db320b65b0ae567d065957cf694a31c"
+  },
+  {
+    "file": "assets/comparison81.jpg",
+    "bytes": 130207,
+    "sha256": "5b8c4d6ada1450cadb5e581c5be8a3f6e007c2a325cd4f11075558367323543d"
+  },
+  {
+    "file": "assets/comparison81.mp4",
+    "bytes": 1211305,
+    "sha256": "435d2dd495333d884a99e343c489b7f5d17841dd93cc907c85ed472d1418d0db"
+  },
+  {
+    "file": "assets/comparison93.jpg",
+    "bytes": 132886,
+    "sha256": "3a0b9ecc08eebd7dacc74c4ae1943c6abf0034476fc2bc6d4d1d2130d75592de"
+  },
+  {
+    "file": "assets/comparison93.mp4",
+    "bytes": 1639336,
+    "sha256": "a888702b9368102909b394c769ae282c120db1223894a02fcec625ffca0d0a80"
+  },
+  {
+    "file": "assets/comparisons.json",
+    "bytes": 3510,
+    "sha256": "7d64d4c58d039abeab1e952ee6c779fa41c7b8ca15703560e5508ab06ee7f022"
+  },
+  {
     "file": "assets/gallery_himo1.mp4",
     "bytes": 294684,
     "sha256": "86adf1d164876b1236ac5cddf44122f82c56b6d800e0b9cbe296bd17d9cd26fe"
