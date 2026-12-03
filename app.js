@@ -19,5 +19,4 @@ document.querySelectorAll('[data-sample]').forEach(b=>b.onclick=()=>{
 });
 document.querySelector('#restart').onclick=()=>{video.pause();video.currentTime=0;};
 
-document.querySelectorAll('[data-gallery]').forEach(button=>button.onclick=()=>{select(button,'[data-gallery]');document.querySelectorAll('.gallery-card').forEach(card=>{card.hidden=button.dataset.gallery!=='all'&&button.dataset.gallery!==card.dataset.dataset;if(card.hidden)card.querySelector('video').pause();});});
 document.querySelectorAll('video').forEach(player=>player.addEventListener('play',()=>document.querySelectorAll('video').forEach(other=>{if(other!==player)other.pause();})));
