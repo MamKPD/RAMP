@@ -1,0 +1,14 @@
+{
+  "sample": 90,
+  "frames": 300,
+  "fps": 30,
+  "source_sha256": "50c08ea4a04b9edc1f9fcc653da4d5d328d4d2190ed51c7a8a6e61c24082fcba",
+  "video_sha256": "737122fe65d678cb0e677179371dcb442089b3117b7ddbde5ad7eddb0b9d3df0",
+  "left": "HIMO Baseline, no motion postprocessing",
+  "right": "RAMP with motion smoothing, support constraints and contact refinement for visualization",
+  "camera": "Shared fixed camera and full-sequence bounds",
+  "website_video_resolution": [
+    1280,
+    720
+  ]
+}

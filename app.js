@@ -3,6 +3,19 @@ function select(button,group){document.querySelectorAll(group).forEach(b=>{b.cla
 function table(setting){document.querySelector('#scores').innerHTML=data[setting].map((r,i)=>`<tr class="${i===2?'final':''}">${r.map((v,j)=>j===0?`<th scope="row">${v}</th>`:`<td>${v}</td>`).join('')}</tr>`).join('');}
 document.querySelectorAll('[data-setting]').forEach(b=>b.onclick=()=>{select(b,'[data-setting]');table(b.dataset.setting);});table(2);
 const video=document.querySelector('#comparison');
+const comparisons={
+  93:{frames:300,caption:'A guy picks up the teapot in his right hand and pours it into a mug. He then picks up the mug in his left hand and pours it into a washbasin.'},
+  90:{frames:300,caption:'The person puts the banana on the knifeboard with his right hand and cuts it with a knife in his right hand.'}
+};
+document.querySelectorAll('[data-sample]').forEach(button=>button.onclick=()=>{
+  const id=button.dataset.sample,item=comparisons[id];
+  if(button.getAttribute('aria-pressed')==='true')return;
+  select(button,'[data-sample]');
+  video.pause();video.poster=`assets/comparison${id}.jpg`;video.src=`assets/comparison${id}_web.mp4`;
+  video.setAttribute('aria-label',`HIMO and RAMP comparison, Sample ${id}`);video.load();
+  document.querySelector('#video-label').textContent=`Sample ${id} · ${item.frames} frames · 30 fps`;
+  document.querySelector('#comparison-prompt').textContent=`Input text: ${item.caption}`;
+});
 document.querySelector('#restart').onclick=()=>{video.pause();video.currentTime=0;};
 
 document.querySelectorAll('video').forEach(player=>player.addEventListener('play',()=>document.querySelectorAll('video').forEach(other=>{if(other!==player)other.pause();})));
